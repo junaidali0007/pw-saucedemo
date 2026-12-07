@@ -1,0 +1,29 @@
+- generic [ref=f1e383]:
+  - generic [ref=f1e384]:
+    - banner [ref=f1e385]:
+      - generic [ref=f1e386]:
+        - generic [ref=f1e387]:
+          - button "Open Menu" [ref=f1e388] [cursor=pointer]
+          - img "Open Menu" [ref=f1e389]
+        - generic [ref=f1e390]: Swag Labs
+        - button "Cart, empty" [ref=f1e393]
+      - generic [ref=f1e394]: "Checkout: Complete!"
+    - main [ref=f1e396]:
+      - img "Pony Express" [ref=f1e397]
+      - heading "Thank you for your order!" [level=2] [ref=f1e398]
+      - generic [ref=f1e399]: Your order has been dispatched, and will arrive just as fast as the pony can get there!
+      - generic [ref=f1e400]:
+        - button "Back Home" [ref=f1e401] [cursor=pointer]
+        - button "Generate PDF order" [ref=f1e402] [cursor=pointer]
+  - contentinfo [ref=f1e403]:
+    - list [ref=f1e404]:
+      - listitem [ref=f1e405]:
+        - link "X" [ref=f1e406] [cursor=pointer]:
+          - /url: https://x.com/saucelabs
+      - listitem [ref=f1e407]:
+        - link "Facebook" [ref=f1e408] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=f1e409]:
+        - link "LinkedIn" [ref=f1e410] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=f1e411]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
